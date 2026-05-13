@@ -1,0 +1,13 @@
+{
+    "app":  "d8f-aio-tools",
+    "version":  "1.0.3",
+    "released_at":  "2026-05-13T04:24:47Z",
+    "notes":  "add auto update version",
+    "mandatory":  false,
+    "installer":  {
+                      "url":  "https://github.com/khachoang-info/d8f-aio-tools-releases/releases/download/v1.0.3/d8f-aio-tools-setup-1.0.3.exe",
+                      "filename":  "d8f-aio-tools-setup-1.0.3.exe",
+                      "sha256":  "d0a67980cdf13d0afaa09549eb019d2b2698452c252f898aff3a7452ed311aa7",
+                      "size_bytes":  165722233
+                  }
+}
