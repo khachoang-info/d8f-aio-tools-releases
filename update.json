@@ -1,13 +1,13 @@
 {
     "app":  "d8f-aio-tools",
-    "version":  "1.0.3",
-    "released_at":  "2026-05-13T04:24:47Z",
-    "notes":  "add auto update version",
+    "version":  "1.0.4",
+    "released_at":  "2026-05-22T13:48:26Z",
+    "notes":  "xoay proxy, update model omni",
     "mandatory":  false,
     "installer":  {
-                      "url":  "https://github.com/khachoang-info/d8f-aio-tools-releases/releases/download/v1.0.3/d8f-aio-tools-setup-1.0.3.exe",
-                      "filename":  "d8f-aio-tools-setup-1.0.3.exe",
-                      "sha256":  "d0a67980cdf13d0afaa09549eb019d2b2698452c252f898aff3a7452ed311aa7",
-                      "size_bytes":  165722233
+                      "url":  "https://github.com/khachoang-info/d8f-aio-tools-releases/releases/download/v1.0.4/d8f-aio-tools-setup-1.0.4.exe",
+                      "filename":  "d8f-aio-tools-setup-1.0.4.exe",
+                      "sha256":  "13bebf581e215fd0f6057fbb6cfd54fb6fc7fa7483ee6fcc1a9cadcf6a22384e",
+                      "size_bytes":  169672723
                   }
 }
