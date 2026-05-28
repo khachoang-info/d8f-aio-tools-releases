@@ -1,13 +1,13 @@
 {
     "app":  "d8f-aio-tools",
-    "version":  "1.0.4",
-    "released_at":  "2026-05-22T13:48:26Z",
-    "notes":  "xoay proxy, update model omni",
+    "version":  "1.0.5",
+    "released_at":  "2026-05-28T09:41:34Z",
+    "notes":  "fix veo image",
     "mandatory":  false,
     "installer":  {
-                      "url":  "https://github.com/khachoang-info/d8f-aio-tools-releases/releases/download/v1.0.4/d8f-aio-tools-setup-1.0.4.exe",
-                      "filename":  "d8f-aio-tools-setup-1.0.4.exe",
-                      "sha256":  "13bebf581e215fd0f6057fbb6cfd54fb6fc7fa7483ee6fcc1a9cadcf6a22384e",
-                      "size_bytes":  169672723
+                      "url":  "https://github.com/khachoang-info/d8f-aio-tools-releases/releases/download/v1.0.5/d8f-aio-tools-setup-1.0.5.exe",
+                      "filename":  "d8f-aio-tools-setup-1.0.5.exe",
+                      "sha256":  "6b66aa825a3c465cc8d110d60db1b5e460914daf5151b207f1fa9cabc9b40368",
+                      "size_bytes":  169662166
                   }
 }
